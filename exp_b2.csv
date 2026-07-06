@@ -1,0 +1,4 @@
+regime,sum_k,sum_n,n_reqs,latency_ms,mem_alloc_GB,mem_reserved_GB
+a_allnew_n0,512,0,2,176.673,16.493,16.502
+b_medium_8k,512,16384,2,228.473,19.101,19.42
+c_fewlong_28k,512,28672,2,266.095,23.328,23.746
